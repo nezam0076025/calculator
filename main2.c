@@ -1,4 +1,4 @@
 #include<stdio.h>
 int main(){
-printf("Hello git with c");
+printf(" git version 2");
 return 0;}
